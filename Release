@@ -4,10 +4,10 @@ Suite: stable
 Codename: focal
 Architectures: all
 Components: main
-Date: Sun, 06 Dec 2026 14:04:22 +0000
+Date: Sun, 06 Dec 2026 17:01:56 +0000
 MD5Sum:
- 37438ecf25abfacc5faf1dbc8475247b     6749 Packages
- 74c7476f9419e28c99a718131ef8a541     1978 Packages.gz
+ 7cfc5e82321b906045b1f9668e61d3b5     7147 Packages
+ f2295b676c7abfa37631995bcb2151ac     2085 Packages.gz
 SHA256:
- bda36182daf9779d93cc5d938f2eee8f82c55676acb8b544b28455e6000cb9f1     6749 Packages
- bed8faa7faec0eed4c2110db80b1d03e2c0a2a4b50d90cbfe07765aa7c42eb23     1978 Packages.gz
+ 4402384a84f364bcd00fb86d60124376b52de897021356cd8e3d14474056038a     7147 Packages
+ 47533c24261e8ae80d0e4ba7abdc3700085d235edf6d48896a748d92a1f3b991     2085 Packages.gz
