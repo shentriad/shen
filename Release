@@ -1,0 +1,13 @@
+Origin: focal-cask
+Label: focal-cask
+Suite: stable
+Codename: focal
+Architectures: all
+Components: main
+Date: Sun, 06 Dec 2026 13:54:16 +0000
+MD5Sum:
+ 5e8c8d900a66cb67d4a75b6d1521c3fc     6749 Packages
+ 86405371f71bad5915a00be231f2a121     1980 Packages.gz
+SHA256:
+ 1dda258059ee4398cffa584798d1f142b84a31d5f76be2a4f3dcb15b62531566     6749 Packages
+ 790042836a1be57d3997cba8e698252c8ee63e07d9a04c4a88770a10c0f82283     1980 Packages.gz

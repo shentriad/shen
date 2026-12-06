@@ -1,0 +1,238 @@
+Package: focal-cask-q1
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 4
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q1
+Filename: ./focal-cask-q1_0.3.0_all.deb
+Size: 1848
+MD5sum: 68ffc4f16b9b032b533f792c6507cca6
+SHA1: e04ad2c63e0547143366290c3c917b50e13e544d
+SHA256: fd9ec88ec184638a25126edaeca82866dbdd9aa43074d9de5206b42fbef76ad4
+
+Package: focal-cask-q2
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 2
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q2
+Filename: ./focal-cask-q2_0.3.0_all.deb
+Size: 1502
+MD5sum: 1a751d3e1cb65244d9cadab6b782e7af
+SHA1: c41c3986d8231841d1629c6a279597c14c0526a7
+SHA256: 91e5a16d2a67afe752e5bbd94221bb95d83328362c520ed1c646d57528d08a6c
+
+Package: focal-cask-q3
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q3
+Filename: ./focal-cask-q3_0.3.0_all.deb
+Size: 1778
+MD5sum: 9f6ba206e4f6ab39ac590b96d5568f33
+SHA1: ac82b2eee15b43c871d3e5a0a82ed42116f90781
+SHA256: 04bdc44848807213f3b77af2f8fa5b101a2e40a7d0902140850d47aa579d1e53
+
+Package: focal-cask-q4
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 1
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q4
+Filename: ./focal-cask-q4_0.3.0_all.deb
+Size: 1380
+MD5sum: 3503b3d87ffc5b83643fb8b7aca819fc
+SHA1: 1e209271525c712c25e0b8e007ca1bfab8141528
+SHA256: 5487a53fd8666010660ce922b5192511b9a0d9f107cdac81987ec21972eff97d
+
+Package: focal-cask-q5
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q5
+Filename: ./focal-cask-q5_0.3.0_all.deb
+Size: 1672
+MD5sum: c77e73c8ccbe7a5fec6ac13ea6a8ab17
+SHA1: 6c69c70c5f88f72fab2fad191a8f18e01bf06555
+SHA256: cbd5f5d14030f31e25a42b86302a60b39ffc67f5e39ef3ee9ef9f9618ff8d366
+
+Package: focal-cask-q6
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q6
+Filename: ./focal-cask-q6_0.3.0_all.deb
+Size: 1798
+MD5sum: 6f8a84c4f7d1751c36f145f87a463f0b
+SHA1: 02c2d3c62181d669c6ef6ffd43246e8a4d9b64c8
+SHA256: 15a2f61f70f8ff402025a3e808bd6ba79b63be3981580de61a777150902e12bf
+
+Package: focal-cask-q7
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q7
+Filename: ./focal-cask-q7_0.3.0_all.deb
+Size: 1664
+MD5sum: ba8442a922be05e2b264d5b5cb592d77
+SHA1: d1374d45f958d11b0502b4ed220de55865cc17ed
+SHA256: e0f21f7c0a7ebcaeed58af2d471a859ca58e39078acd1a5938fe53dffd8096a7
+
+Package: focal-cask-q8
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q8
+Filename: ./focal-cask-q8_0.3.0_all.deb
+Size: 1690
+MD5sum: f2e133af017403e58c746a6542c338db
+SHA1: 0e16bcfc23bf0c58de186458c1e9e56ddb09d100
+SHA256: 548e20fbbfd3581cd01cfd925b38b2a4831384a7aab11bd244257853403034dd
+
+Package: focal-cask-q9
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 2
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q9
+Filename: ./focal-cask-q9_0.3.0_all.deb
+Size: 1348
+MD5sum: ef06b684b377daa2811c56fc63cb6d78
+SHA1: e38c76eeca2717fe34fdf007da3610b120dd31db
+SHA256: 2f5abfd0ca953da93b186e49f45c8317726d9e9ac1015dd0ff317b459e4ba195
+
+Package: focal-cask-q10
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 2
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q10
+Filename: ./focal-cask-q10_0.3.0_all.deb
+Size: 1486
+MD5sum: f3635a8af8dda023db2f055bd9eab92d
+SHA1: 783995a88604a945f4ae99fcbbd20e7c49ce80cc
+SHA256: de7d524e51c425635375934bea1d1c686447798e3db22138339cd516bc3e9584
+
+Package: focal-cask-q11
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 2
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q11
+Filename: ./focal-cask-q11_0.3.0_all.deb
+Size: 1790
+MD5sum: f7fc1afebf00f497f13fe1c206fe6301
+SHA1: 9b71336e9e03e9abc0c2b9dd2eeab8f5cc9937ba
+SHA256: 2dbed32d102f0a02477050fe64dea19a3c88a27c4e410b24e21fb0412b4616e7
+
+Package: focal-cask-q12
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 5
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q12
+Filename: ./focal-cask-q12_0.3.0_all.deb
+Size: 2290
+MD5sum: a35489eff01af84ec14fb8798657fe3a
+SHA1: 605ee124418d5ec87f369f755529646772cd5a3a
+SHA256: 1cf8aaa4de0658c55375296feaf4806f4b4e8130c488a784ace61d975dbf8844
+
+Package: focal-cask-q13
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 3
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q13
+Filename: ./focal-cask-q13_0.3.0_all.deb
+Size: 1704
+MD5sum: e3af6009d9f2238462c4f88eef556cdb
+SHA1: a83402c91c269d35aaba803b794454fda8ba14ae
+SHA256: 6959626d20283cd2c9f88b10ad30803a181f261079b02c8843108524f44aad3c
+
+Package: focal-cask-q14
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 2
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q14
+Filename: ./focal-cask-q14_0.3.0_all.deb
+Size: 1518
+MD5sum: 2344e6e640273c4276d24a13bcfe283c
+SHA1: ca61fd64ba761baa6dd33eb6e8011f2c2160c580
+SHA256: 859c5f6c9ac2a9ec064c84b6dc2f85ba240fc200cec8697094bbe4ada9c65fc5
+
+Package: focal-cask-q15
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 1
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q15
+Filename: ./focal-cask-q15_0.3.0_all.deb
+Size: 1198
+MD5sum: a20614d0ca5c07fc80681b67c40cf61a
+SHA1: df946dec136e35f9acb7f674a6b395ad7fb0980c
+SHA256: 95fd0450405c5acb1c4239304e96ef68f2fc7c28bc5bd891685292f5e99ed152
+
+Package: focal-cask-q16
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 1
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask module q16
+Filename: ./focal-cask-q16_0.3.0_all.deb
+Size: 1486
+MD5sum: 04ceda842ac40f7dc200b94156901928
+SHA1: cd6a1a89a3253ebe2b370c05c2cf4f9dab4f0f16
+SHA256: 61cba452c9147285394bd17c6d8497a79dcc8b1afa7b56adeca0a5ff32497cec
+
+Package: focal-cask
+Version: 0.3.0
+Section: utils
+Priority: optional
+Architecture: all
+Installed-Size: 47
+Maintainer: Anirudh <anirudh@localhost>
+Description: focal-cask modular utilities (q1-q16)
+Filename: ./focal-cask_0.3.0_all.deb
+Size: 10334
+MD5sum: 7439a0a1bccc43aee8d6864f236a9c7f
+SHA1: b75a4d2e74336d020ccce511f79baba89d035fbd
+SHA256: 4a901590534a5401e7e212c98ed1d709d04d7f2b975e051f681fc86154a46331
+
